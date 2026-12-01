@@ -1,0 +1,65 @@
+{
+  "config": {
+    "ciclo": 120,
+    "amarillo": 3,
+    "separacion": 2,
+    "minimo": 15,
+    "maximo": 45,
+    "cambio_max": 5,
+    "inicial": [
+      24,
+      23,
+      24,
+      23
+    ],
+    "segundos_por_tramo": 2,
+    "capacidad_interna": 24,
+    "intervalo_acceso": 1,
+    "intervalo_interior": 1
+  },
+  "semillas": [
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56
+  ],
+  "semilla_detalle": 42,
+  "casos": {
+    "01_manana": [
+      "Mañana",
+      "mañana",
+      false
+    ],
+    "02_mediodia": [
+      "Mediodía",
+      "mediodía",
+      false
+    ],
+    "03_tarde": [
+      "Tarde",
+      "tarde",
+      false
+    ],
+    "04_tarde_redistribuida": [
+      "Tarde redistribuida",
+      "tarde",
+      true
+    ]
+  },
+  "fps": 45,
+  "ventana_zoom_min": [
+    45,
+    90
+  ]
+}
